@@ -1,0 +1,1 @@
+this uses the data on the pdf as a prompt with chhatGPT if you provide other training or prompting it will be more accurate to your use case
